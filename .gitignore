@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+data.db
+.DS_Store
